@@ -227,6 +227,8 @@ void test_at_least_two_alive() {
     cout << "Case 7: A dead, B dead, C alive" << endl;
     assert(at_least_two_alive(false, false, true) == false);
 
+    cout << "Case 8: A dead, B dead, C dead" << endl;
+
     cout << "All cases passed." << endl;
     cout << endl;
 }
